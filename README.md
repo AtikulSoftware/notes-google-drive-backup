@@ -19,7 +19,7 @@
 
 | হোম স্ক্রিন | নোট Add/Edit |
 |---|---|
-| ![Home Screen](screenshots/home_screen.png) | ![Add Note](screenshots/add_note.png) |
+| ![Home Screen](screenshots/home_screen.jpg) | ![Add Note](screenshots/add_note.jpg) |
  
 ---
 
