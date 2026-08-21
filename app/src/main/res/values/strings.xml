@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Notes With Backup</string>
+
+    <string name="floating_action_button">Floating Action Button</string>
+
+    <string name="note_title">নোট টাইটেল</string>
+    <string name="note_content">নোট কন্টেন্ট ...</string>
+
+    <string name="menu_backup_to_drive">ড্রাইভে ব্যাকআপ করুন</string>
+    <string name="menu_restore_from_drive">ড্রাইভ থেকে রিস্টোর করুন</string>
+    <string name="save_btn">সেভ করুন</string>
+    <string name="note_delete_btn">Note Delete Icon Button</string>
+</resources>

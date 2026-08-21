@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.NotesWithBackup" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+
+        <!-- Fonts -->
+        <item name="android:fontFamily">@font/hind_siliguri</item>
+        <item name="fontFamily">@font/hind_siliguri</item>
+    </style>
+
+    <style name="Theme.NotesWithBackup" parent="Base.Theme.NotesWithBackup" />
+</resources>
