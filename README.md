@@ -15,6 +15,15 @@
 
 ---
 
+## 📸 স্ক্রিনশট
+
+| হোম স্ক্রিন | নোট Add/Edit |
+|---|---|
+| ![Home Screen](screenshots/home_screen.png) | ![Add Note](screenshots/add_note.png) |
+ 
+---
+
+
 ## 🛠️ টেকনোলজি
 
 | বিষয় | লাইব্রেরি/টুল |
